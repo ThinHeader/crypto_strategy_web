@@ -1,0 +1,52 @@
+/* 全局样式 */
+html, body, #root, .ant-layout, .ant-layout-content {
+  scrollbar-width: none !important;  /* Firefox */
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  overflow-y: auto !important;
+}
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar,
+.ant-layout::-webkit-scrollbar,
+.ant-layout-content::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* 确保所有可滚动元素都不显示滚动条 */
+* {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+*::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+}
+
+/* 保留之前的 config-container 相关样式 ... */
+.config-container {
+  /* 确保容器占满整个视口高度 */
+  height: 100vh;
+  /* 添加内边距防止内容贴边 */
+  padding: 24px;
+  /* 隐藏滚动条但保持可滚动功能 */
+  overflow-y: auto;
+  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+
+/* Chrome, Safari 和 Opera 浏览器 */
+.config-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* 确保内部内容也不显示滚动条 */
+.config-container * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.config-container *::-webkit-scrollbar {
+  display: none;
+}

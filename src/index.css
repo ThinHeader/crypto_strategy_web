@@ -1,0 +1,224 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+*::-webkit-scrollbar {
+  display: none !important;  /* Chrome, Safari and Opera */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif;
+  background-color: #141414;
+}
+
+.ant-layout {
+  background: #141414;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.ant-layout-sider {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.ant-menu-inline {
+  border-right: none !important;
+  background: #000000 !important;
+}
+
+.ant-menu-item-selected {
+  background-color: #262626 !important;
+}
+
+.ant-menu-item:hover {
+  color: #D4AF37 !important;
+}
+
+.ant-menu-item-selected {
+  color: #D4AF37 !important;
+}
+
+.ant-btn-primary {
+  background: #D4AF37 !important;
+  border-color: #D4AF37 !important;
+}
+
+.ant-btn-primary:hover {
+  background: #C5A028 !important;
+  border-color: #C5A028 !important;
+}
+
+.ant-card {
+  background: #1f1f1f;
+  border: 1px solid #303030;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-card-body {
+  flex: 1;
+  overflow: auto;
+  padding-bottom: 0 !important;
+}
+
+.ant-table {
+  background: #1f1f1f;
+}
+
+.ant-modal-content {
+  background: #1f1f1f !important;
+}
+
+.ant-modal-header {
+  background: #1f1f1f !important;
+}
+
+.ant-input, .ant-select-selector, .ant-input-password {
+  background: #141414 !important;
+  border-color: #303030 !important;
+  color: #fff !important;
+}
+
+.ant-form-item-label > label {
+  color: #fff !important;
+}
+
+.ant-card-head {
+  border-bottom: 1px solid #303030;
+}
+
+.ant-card-head-title {
+  color: #D4AF37 !important;
+}
+
+.ant-table-cell {
+  background: #1f1f1f !important;
+  border-bottom: 1px solid #303030 !important;
+}
+
+.ant-table-thead > tr > th {
+  background: #262626 !important;
+  border-bottom: 1px solid #303030 !important;
+  color: #D4AF37 !important;
+}
+
+.ant-list-item {
+  padding: 12px 0 !important;
+}
+
+.ant-layout-content {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-layout-footer {
+  padding: 0;
+  background: #000000;
+  border-top: 1px solid #303030;
+}
+
+.ant-table-wrapper {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+/* 特别针对 ant-design 组件的滚动条 */
+.ant-table-body::-webkit-scrollbar,
+.ant-card-body::-webkit-scrollbar,
+.ant-modal-body::-webkit-scrollbar {
+  display: none !important;
+}
+
+.hide-scrollbar .ant-table-body {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.hide-scrollbar .ant-table-body::-webkit-scrollbar {
+  display: none !important;
+}
+
+.react-resizable {
+  position: relative;
+}
+
+.react-resizable-handle {
+  position: absolute;
+  width: 12px;
+  height: 100%;
+  left: -6px;
+  top: 0;
+  cursor: col-resize;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.react-resizable-handle::after {
+  content: '';
+  width: 4px;
+  height: 100%;
+  background: #303030;
+  border-radius: 2px;
+  transition: background-color 0.3s;
+}
+
+.react-resizable-handle:hover::after {
+  background: #D4AF37;
+}
+
+.react-resizable-handle:active::after {
+  background: #D4AF37;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+.ant-spin-nested-loading {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+.ant-spin-container {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+.ant-table {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+.ant-table-container {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+.ant-table-body {
+  flex: 1 1 auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: auto !important;
+}

@@ -1,0 +1,22 @@
+.quick-trade-modal {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  margin: 0 !important;
+  pointer-events: none !important;
+}
+
+.quick-trade-modal .ant-modal {
+  position: absolute !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  top: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: auto !important;
+}
+
+.quick-trade-modal .ant-modal-content {
+  border-radius: 12px !important;
+  pointer-events: auto !important;
+}
