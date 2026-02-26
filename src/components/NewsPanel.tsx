@@ -26,7 +26,6 @@ let isPlayingSound = false; // Flag to track if the sound is currently playing
 export const NewsPanel: React.FC = () => {
   // Construct the WebSocket URL using the current window location
   const BACKEND_WS_URL = `ws://${window.location.hostname}:${window.location.port}/ws`
-  // const BACKEND_WS_URL = `ws://152.32.145.130:56777/ws`;
   // const BACKEND_WS_URL = `ws://localhost:3000/ws`;
   const { Text } = Typography;
 
